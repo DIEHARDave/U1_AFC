@@ -82,6 +82,12 @@ if [ "$AFC_LITE" = 1 ] && [ -f "$AFC_LITE_TWEAK" ]; then
     chown -h lava:lava "$EXT_K/afc.cfg"
 fi
 
+# AFC's T0.. lane records outlive it in Moonraker (screens and slicers keep
+# showing those lanes); AFC-Lite writes its own again
+say "Removing AFC's lane records from Moonraker"
+python3 "$HERE/clear_afc_lane_data.py" "$MOON" \
+    || echo "!! Could not remove them: delete the T<n> keys of Moonraker's lane_data by hand."
+
 if [ "$REMOVE_AFC" = 1 ]; then
     say "Removing $AFC_DIR"
     rm -rf "$AFC_DIR"

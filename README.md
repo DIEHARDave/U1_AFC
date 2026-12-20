@@ -89,6 +89,8 @@ bash /home/lava/U1_AFC/uninstall.sh            # back to AFC-Lite
 bash /home/lava/U1_AFC/uninstall.sh --no-afc-lite --remove-afc
 ```
 
+Both remove AFC's lane records (T0, T1, ...) from Moonraker's `lane_data`.
+
 ## Bridge options
 
 `printer_data/config/AFC/u1_afc.cfg` (all optional):
@@ -179,6 +181,7 @@ the head-runout bug, not reported yet, and the `auto_home` fix,
 | Path | |
 |---|---|
 | `install.sh`, `uninstall.sh` | Run on the printer as root |
+| `clear_afc_lane_data.py` | Run by `uninstall.sh`: removes AFC's `lane_data` records |
 | `extras/u1_afc.py` | Bridge module, symlinked into `klippy/extras` |
 | `config/u1_afc.cfg` | Copied to `printer_data/config/AFC/` |
 | `patches/` | Optional `*.patch` files applied to the fresh AFC tree (none at the moment) |
