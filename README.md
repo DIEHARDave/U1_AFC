@@ -1,5 +1,7 @@
 # U1_AFC
 
+> **Parts:** the printers, boards, readers and other gear that go with this project are listed at [projects.die-hard.net/gear](https://projects.die-hard.net/gear) (Amazon affiliate links).
+
 The full [AFC-Klipper-Add-On](https://github.com/AFCProject/AFC-Klipper-Add-On)
 (the AFC Project) on a **Snapmaker U1** running
 [PAXX extended firmware](https://github.com/paxx12-snapmaker-u1/SnapmakerU1-Extended-Firmware),
